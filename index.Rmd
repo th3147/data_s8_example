@@ -1,0 +1,41 @@
+---
+title: "My awesome website"
+output: 
+  html_document:
+    toc: true
+    toc_float: true
+---
+
+# This is Jeff's awesome website
+
+![](https://media.giphy.com/media/drXGoW1iudhKw/giphy.gif)
+
+### Another subsection
+
+testing
+
+<img src="./everything-is-possible-at-home-PC.jpg" style="width:75%">
+
+Put some link to other website: 
+
+* [google scholar](https://scholar.google.com/)
+* [P8105](https://p8105.com/making_websites.html)
+
+Local image
+
+![](./everything-is-possible-at-home-PC.jpg)
+
+## Link to the page within the site
+
+[About me](About_me.html)
+
+
+## Quarterly Results {.tabset}
+
+### By Product
+
+(tab content)
+
+### By Region
+
+(tab content)

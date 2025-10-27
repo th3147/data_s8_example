@@ -1,0 +1,23 @@
+name: "Yay internet!"
+output_dir: "."
+navbar:
+  title: "Home"
+  right:
+    - text: "About"
+      href: about_me.html
+    - text: "Plotly"
+      href: ploty.html
+    - text: "Dash"
+      href: dashboard.html
+    - icon: fa-envelope fa-lg
+      href: mailto:<you@youremail.com>
+    - icon: fab fa-github
+      href: http://github.com/th3147
+    - icon: fas fa-bus
+      href: http://github.com/th3147
+output:
+  html_document:
+    theme: cosmo
+
+    
+    
